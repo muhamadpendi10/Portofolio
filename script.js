@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const now = new Date().toLocaleString();
     document.getElementById("time").value = now;
 
-    emailjs.sendForm("service_rci16qo", "template_nodc79l", this)
+    emailjs.sendForm("service_wssh4pn", "template_q6gow9g", this)
       .then(() => {
         alert("Pesan berhasil dikirim!");
         form.reset();

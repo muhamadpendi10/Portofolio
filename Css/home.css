@@ -40,6 +40,21 @@ body {
   color: #0dcaf0; 
 }
 
+.navbar-nav .nav-link::after{
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #0dcaf0;
+  transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after{
+  width: 100%;
+}
+
 .btn-primary {
   background: linear-gradient(to right, #38f9d7, #6e45e2);
   border: none;
