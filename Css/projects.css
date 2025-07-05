@@ -1,0 +1,56 @@
+/* Gradient Judul Section */
+#projects {
+  background-color: hwb(188 2% 74%);
+  padding: 4rem 0;
+}
+.gradient-text {
+ background: conic-gradient(from 0deg, #4561ff, #17e4ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+
+.badge.bg-purple {
+  background-color: #ed104f;
+}
+
+.badge.bg-ten {
+  background-color: #1627e7;
+}
+
+.badge.bg-win {
+  background-color: #28b231;
+}
+
+.card-img-small {
+  height: 180px;   
+  object-fit: cover;
+  width: 100%;
+}
+
+.card {
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.btn-download-github img{
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+  object-fit: contain;
+}
+
+.btn-download-github{
+  background: linear-gradient(to right, #00c6ff, #7f00ff);
+  border: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+

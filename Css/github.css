@@ -1,0 +1,11 @@
+#github {
+  background-color: hwb(189 0% 75%);
+  padding: 4rem 0;
+}
+
+.gradient-text {
+ background: conic-gradient(from 0deg, #4561ff, #17e4ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}

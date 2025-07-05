@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0e1e2d;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+}
+
+.gradient-text {
+  background: linear-gradient(to right, #38f9d7, #6e45e2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 3rem;
+}
+
+.navbar-brand {
+ background: linear-gradient(to right, #38f9d7, #4e13f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent ;
+  font-size: 3rem;   
+}
+
+.navbar {
+  background-color:#6d6d6d  !important; 
+}
+
+.navbar-nav .nav-link {
+  position: relative;
+  color: white;
+  margin: 0 10px;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #0dcaf0; 
+}
+
+.btn-primary {
+  background: linear-gradient(to right, #38f9d7, #6e45e2);
+  border: none;
+}
+
+.btn-outline-info {
+  border: 2px solid #38f9d7;
+  color: #38f9d7;
+}
+
+.btn-outline-info:hover {
+  background-color: #38f9d7;
+  color: #000;
+}
