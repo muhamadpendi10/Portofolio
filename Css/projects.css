@@ -1,56 +1,108 @@
-/* Gradient Judul Section */
+/* projects.css */
+
 #projects {
-  background-color: hwb(188 2% 74%);
-  padding: 4rem 0;
+  background:
+    radial-gradient(circle at 80% 15%, rgba(56, 189, 248, 0.12), transparent 45%),
+    #0b1120;
+  padding: 5rem 0;
+  color: #f1f5f9;
 }
-.gradient-text {
- background: conic-gradient(from 0deg, #4561ff, #17e4ff);
+
+#projects .gradient-text {
+  background: linear-gradient(90deg, #e2e8f0, #38bdf8, #818cf8);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
-  font-weight: bold;
+  font-weight: 700;
+  letter-spacing: -0.02em;
 }
 
-.badge.bg-purple {
-  background-color: #ed104f;
+/* Badges (subtle, konsisten, mudah dibaca) */
+#projects .badge {
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  padding: 0.42rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
 }
 
-.badge.bg-ten {
-  background-color: #1627e7;
+#projects .badge.bg-purple {
+  background-color: rgba(129, 140, 248, 0.16) !important;
+  color: #c7d2fe;
+  border-color: rgba(129, 140, 248, 0.35);
 }
 
-.badge.bg-win {
-  background-color: #28b231;
+#projects .badge.bg-ten {
+  background-color: rgba(56, 189, 248, 0.16) !important;
+  color: #bae6fd;
+  border-color: rgba(56, 189, 248, 0.35);
 }
 
-.card-img-small {
-  height: 180px;   
-  object-fit: cover;
-  width: 100%;
+#projects .badge.bg-win {
+  background-color: rgba(16, 185, 129, 0.16) !important;
+  color: #a7f3d0;
+  border-color: rgba(16, 185, 129, 0.35);
 }
 
-.card {
-  border-radius: 1rem;
+/* Project Cards */
+#projects .card {
+  background: rgba(15, 23, 42, 0.88);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 16px;
   overflow: hidden;
-  transition: transform 0.3s ease;
+  box-shadow: 0 14px 32px rgba(2, 6, 23, 0.42);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
-.card:hover {
-  transform: translateY(-5px);
+#projects .card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(56, 189, 248, 0.48);
+  box-shadow: 0 22px 46px rgba(2, 6, 23, 0.65);
 }
 
-.btn-download-github img{
+#projects .card-img-small {
+  height: 190px;
+  width: 100%;
+  object-fit: cover;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+#projects .card-title {
+  color: #f8fafc;
+  font-weight: 700;
+}
+
+#projects .card-text {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* GitHub Button */
+#projects .btn-download-github {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0ea5e9, #6366f1);
+  color: #ffffff;
+  border: none;
+  padding: 0.65rem 1.4rem;
+  border-radius: 999px;
+  font-weight: 600;
+  box-shadow: 0 10px 22px rgba(14, 165, 233, 0.24);
+  transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+}
+
+#projects .btn-download-github:hover {
+  color: #ffffff;
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(14, 165, 233, 0.34);
+}
+
+#projects .btn-download-github img {
   width: 16px;
   height: 16px;
   margin-right: 8px;
   object-fit: contain;
 }
-
-.btn-download-github{
-  background: linear-gradient(to right, #00c6ff, #7f00ff);
-  border: none;
-  padding: 0.6rem 1.5rem;
-  border-radius: 50px;
-  font-weight: 600;
-  transition: 0.3s;
-}
-

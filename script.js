@@ -1,24 +1,43 @@
-// Inisialisasi EmailJS
-emailjs.init("trcz4DGRDB5jJFfL7"); // public key 
-
 document.addEventListener("DOMContentLoaded", function () {
   const form = document.getElementById("contact-form");
+  const submitBtn = form.querySelector('button[type="submit"]');
 
-  form.addEventListener("submit", function (e) {
+  form.addEventListener("submit", async function (e) {
     e.preventDefault();
 
-    //  waktu kirim
-    const now = new Date().toLocaleString();
+    const now = new Date().toLocaleString("id-ID");
     document.getElementById("time").value = now;
 
-    emailjs.sendForm("service_wssh4pn", "template_q6gow9g", this)
-      .then(() => {
+    const formData = new FormData(form);
+    formData.append("access_key", "5d4a3a8f-e87c-4bd0-a046-ca34be3933ff");
+
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Sending...";
+    }
+
+    try {
+      const res = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData,
+      });
+      const data = await res.json();
+
+      if (data.success) {
         alert("Pesan berhasil dikirim!");
         form.reset();
-      })
-      .catch((error) => {
-        alert("Terjadi kesalahan saat mengirim pesan.");
-        console.error("EmailJS Error:", error);
-      });
+      } else {
+        alert("Gagal mengirim pesan. Coba lagi ya.");
+        console.error("Web3Forms Error:", data);
+      }
+    } catch (err) {
+      alert("Terjadi kesalahan jaringan.");
+      console.error(err);
+    } finally {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Send";
+      }
+    }
   });
 });
